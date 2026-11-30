@@ -69,7 +69,7 @@ AndanteTribe はゲーム制作を行うクリエイティブグループです�
 | リポジトリ                                                  | 説明                                   | パッケージ                                                                                                                         |
 | ------------------------------------------------------ | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
 | [XieSender](https://github.com/AndanteTribe/XieSender) | XInputEdge から抽出した、軽量・最適化済みの送信専用実装です． | [![NuGet](https://img.shields.io/nuget/v/AndanteTribe.XieSender?label=NuGet&logo=nuget)](https://www.nuget.org/packages/AndanteTribe.XieSender/) |
-| [DiscordClient](https://github.com/AndanteTribe/DiscordClient) | 非公式Discord API クライアントです． | [![NuGet](https://img.shields.io/nuget/v/AndanteTribe.DiscordClient.svg)](https://www.nuget.org/packages/AndanteTribe.DiscordClient/) |
+| [DiscordClient](https://github.com/AndanteTribe/DiscordClient) | 非公式Discord API クライアントです． | [![NuGet](https://img.shields.io/nuget/v/AndanteTribe.DiscordClient?label=NuGet&logo=nuget)](https://www.nuget.org/packages/AndanteTribe.DiscordClient/) |
 
 #### Tools
 
